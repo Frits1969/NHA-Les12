@@ -1,0 +1,96 @@
+header {
+    height: 200;
+    background-color:aqua;
+}
+footer {
+    height: 200;
+    background-color:chartreuse;
+}
+
+tr {
+    height: 150px;
+}
+td {
+    width: 150px;
+    text-align: center;
+    color: #ee0606;
+}
+
+/* iedere cel in de tabel een andere kleur*/
+#id01 {
+    background-color: #0000FF;
+}
+#id02 {
+    background-color: #0033FF;
+}
+#id03 {
+    background-color: #0066FF;
+}
+#id04 {
+    background-color: #0099FF;
+}
+
+#id11 {
+    background-color: #3300FF;
+}
+#id12 {
+    background-color: #3333FF;
+}
+#id13 {
+    background-color: #3366FF;
+}
+#id14 {
+    background-color: #3399FF;
+}
+
+#id21 {
+    background-color: #6600FF;
+}
+#id22 {
+    background-color: #6633FF;
+}
+#id23 {
+    background-color: #6666FF;
+}
+#id24 {
+    background-color: #6699FF;
+}
+
+#id31 {
+    background-color: #9900FF;
+}
+#id32 {
+    background-color: #9933FF;
+}
+#id33 {
+    background-color: #9966FF;
+}
+#id34 {
+    background-color: #9999FF;
+}
+
+/* achtergronden van de woorden */
+.woord01 {
+    background: #0099FF;
+}
+.woord03 {
+    background: #00CCFF;
+}
+.woord11 {
+    background: #3399FF;
+}
+.woord13 {
+    background: #33CCFF;
+}
+.woord21 {
+    background: #6699FF;
+}
+.woord23 {
+    background: #66CCFF;
+}
+.woord31 {
+    background: #9999FF;
+}
+.woord33 {
+    background: #99CCFF;
+}
